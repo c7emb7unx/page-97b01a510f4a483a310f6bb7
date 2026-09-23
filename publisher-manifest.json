@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3279c4dbe7441352cb59f37b",
+  "owner": "c7emb7unx",
+  "repo": "page-97b01a510f4a483a310f6bb7",
+  "title": "RabbitPro",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "97b01a510f4a483a310f6bb7",
+      "a": "RabbitPro",
+      "b": "2027最新官网",
+      "entity": "RabbitPro",
+      "brand": "RabbitPro",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7726da5c64d06e536c695c55e3c3a510d0c6b2883f972d16a544b1f2e7990a69",
+      "content": {
+        "primary_entity": "RabbitPro",
+        "keyword1": "RabbitPro",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "常见客户端：Clash、Shadowrocket、V2RayN、Surge、Stash。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选定套餐，再对照客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_DESCRIPTION": "，RabbitPro 提供基础版、旗舰版与团队版三档订阅，月付与年付均可选，按在线设备数量与每月流量需求区分档位，覆盖流媒体解锁、专线加速与工单支持等权益，适合个人多设备与团队协作场景按需选用。",
+          "AI_FEATURES_INTRO": "三档套餐在流量、设备数量和权益上逐级提升，对照实际使用场景即可快速定位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "每人每月 100GB 适合手机与平板轻度使用，300GB 覆盖多设备日常影音，1000GB 满足团队共享。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，先统计手机、电脑与平板总数再决定。",
+          "AI_FEATURE_TITLE_2": "按设备数量选档",
+          "AI_FEATURE_TEXT_3": "年付价格低于按月累计，长期使用选年付；临时或试用需求用月付更灵活。",
+          "AI_FEATURE_TITLE_3": "按订阅周期选档",
+          "AI_GUIDE_INTRO": "从确定套餐到完成订阅配置，按三步依次操作即可。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_HERO_INTRO": "RabbitPro 是面向海外访问场景的加速服务，提供基础版、旗舰版与团队版三档订阅，按每月流量与同时在线设备数区分，支持月付和年付，可搭配常见客户端完成订阅配置。",
+          "AI_HERO_SUBTITLE": "三档订阅覆盖多设备场景",
+          "AI_HIGHLIGHT_1": "基础版 100GB，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB，IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 1000GB，20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量与设备数逐级提升。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "对照每月流量与同时在线设备数，在基础版、旗舰版、团队版中选定一档，并确认月付或年付。",
+          "AI_STEP_TITLE_1": "选定套餐档位",
+          "AI_STEP_TEXT_2": "确认所用手机、电脑或平板的系统版本是否满足所选客户端的运行要求。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "获取订阅信息后，按所选客户端自身文档导入订阅，检查节点与连接状态是否正常。",
+          "AI_STEP_TITLE_3": "按客户端文档配置订阅",
+          "AI_VISUAL_TITLE": "RabbitPro 订阅方案",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "RabbitPro 的套餐可以随时更换吗？",
+          "AI_FAQ_ANSWER_1": "套餐通常按计费周期生效，升级或更换版本一般在下个周期或按服务方规则处理，建议在续费前根据新周期需求调整。",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出数量时其他设备可能无法同时连接。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按每月价格支付，年付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相当于十个月价格。",
+          "AI_FAQ_QUESTION_4": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在所选客户端中找到订阅或配置导入入口，粘贴订阅信息后更新节点列表，具体步骤以该客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟较敏感的游戏、实时音视频等场景，团队版还支持企业定制路由。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kq78x47j.com",
+    "host": "xn--9kq78x47j.com"
+  },
+  "file_hashes": {
+    "index.html": "860f4cfa72947811a33f7574e337acab7ad679844330a2b7b0a3e52b17557d5f",
+    "sitemap.xml": "15786d0eda330a910d801e6bc1f879cd8cc0198a4a8e6e3a633b5a8c1a5252f0",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2c2bff27384e6a498c85b43351b2cf48a3f3c8559a5019332fed074b68e84864",
+    "robots.txt": "05de0fcea21f5280b1a1318c60cb17988365810ac06805292c38e34e38d96b17",
+    "c294bf7ed8ca5b1e824206f4f3ec69a8.txt": "6d7c4b889ae33452e112d3a26be3672d3e62a76374e87795fc3a040ff914eeff"
+  },
+  "revision": "25d59e39fab17b2c68d8e9058c9d2f8de211e9dd4ea758915f18ed676c65adab"
+}
